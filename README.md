@@ -12,21 +12,23 @@
 
 ---
 
-# 👨‍💻 Sobre mim
+## 👨‍💻 Sobre mim
 
 - **Nome:** Marcos Vinicius de J. Almeida  
 - **Curso:** Análise e Desenvolvimento de Sistemas  
-- **Local:** São Paulo - Brasil  
 - **Foco:** Desenvolvimento de Software  
-- **Objetivo:** Trabalhar como Desenvolvedor de Software  
-- **Status:** Aprendendo todos os dias
+- **Objetivo:** Desenvolvedor de Software  
+- **Interesses:** Backend, APIs, Programação Orientada a Objetos, Banco de Dados  
+- **Status:** Aprendendo todos os dias  
 
-Sou estudante de tecnologia focado em **desenvolvimento de software**.  
+Sou um estudante de tecnologia em constante evolução, focado em **desenvolvimento de software**.  
 Gosto de criar projetos para praticar **lógica de programação, APIs, banco de dados e POO**.
+
+Meu objetivo é crescer como desenvolvedor criando soluções **eficientes**, **escaláveis** e **bem estruturadas**.
 
 ---
 
-# 🛠️ Tecnologias & Ferramentas
+## 🛠️ Tecnologias & Ferramentas
 
 ### Linguagens
 
@@ -34,9 +36,9 @@ Gosto de criar projetos para praticar **lógica de programação, APIs, banco de
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
@@ -56,7 +58,7 @@ Gosto de criar projetos para praticar **lógica de programação, APIs, banco de
 
 ---
 
-# 📊 GitHub Stats
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -80,9 +82,9 @@ Gosto de criar projetos para praticar **lógica de programação, APIs, banco de
 
 ---
 
-# 🚀 Portfólio
+## 🚀 Portfólio
 
-Aqui estarão alguns projetos que desenvolvo para praticar programação e fortalecer meu portfólio.
+Este espaço reúne projetos que desenvolvo de forma independente para **praticar programação e fortalecer meu portfólio**.
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
@@ -90,12 +92,16 @@ Aqui estarão alguns projetos que desenvolvo para praticar programação e forta
 
 ---
 
-# 📫 Onde me encontrar
+## 📫 Onde me encontrar
 
 <div align="center">
 
 <a href="mailto:contato.marcosvinicius2004@gmail.com">
 <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/marcos-vinicius-de-jesus-almeida/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://wa.me/5511960976305">
