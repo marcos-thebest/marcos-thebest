@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Olá%2C+eu+sou+o+Marcos!+👋;Estudante+de+ADS+💻;Focado+em+Backend+Development;Python+%7C+Java+%7C+SQL+%7C+JavaScript;Sempre+aprendendo+novas+tecnologias+🚀)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Olá%2C+eu+sou+o+Marcos!+👋;Estudante+de+ADS+💻;Apaixonado+por+Programação;Python+%7C+Java+%7C+SQL+%7C+JavaScript;Sempre+aprendendo+novas+tecnologias+🚀)](https://git.io/typing-svg)
 
 </div>
 
@@ -17,13 +17,12 @@
 - **Nome:** Marcos Vinicius de J. Almeida  
 - **Curso:** Análise e Desenvolvimento de Sistemas  
 - **Local:** São Paulo - Brasil  
-- **Foco:** Desenvolvimento de Software (Backend)  
+- **Foco:** Desenvolvimento de Software  
 - **Objetivo:** Trabalhar como Desenvolvedor de Software  
+- **Status:** Aprendendo todos os dias
 
 Sou estudante de tecnologia focado em **desenvolvimento de software**.  
-Gosto de criar projetos para praticar **lógica de programação**, **POO**, **APIs** e **banco de dados**.
-
-Atualmente estudo e desenvolvo projetos utilizando **Python, Java, SQL e JavaScript**, sempre buscando melhorar minhas habilidades e construir um portfólio sólido.
+Gosto de criar projetos para praticar **lógica de programação, APIs, banco de dados e POO**.
 
 ---
 
@@ -31,7 +30,7 @@ Atualmente estudo e desenvolvo projetos utilizando **Python, Java, SQL e JavaScr
 
 ### Linguagens
 
-<p>
+<p align="left">
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 
@@ -45,7 +44,7 @@ Atualmente estudo e desenvolvo projetos utilizando **Python, Java, SQL e JavaScr
 
 ### Ferramentas
 
-<p>
+<p align="left">
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 
@@ -73,14 +72,20 @@ Atualmente estudo e desenvolvo projetos utilizando **Python, Java, SQL e JavaScr
 
 </div>
 
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=marcos-thebest&theme=react-dark&hide_border=true&area=true&color=00d4ff&line=00d4ff&point=ffffff" width="100%"/>
+
+</div>
+
 ---
 
 # 🚀 Portfólio
 
-Aqui estão alguns projetos que desenvolvi para praticar programação e fortalecer meu portfólio.
+Aqui estarão alguns projetos que desenvolvo para praticar programação e fortalecer meu portfólio.
 
 | Projeto | Descrição | Tecnologias |
-|------|-----------|-------------|
+|---|---|---|
 | Em breve | Projetos em desenvolvimento | Python / Java / SQL |
 
 ---
@@ -93,8 +98,8 @@ Aqui estão alguns projetos que desenvolvi para praticar programação e fortale
 <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://wa.me/5511960976305">
+<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 
 </div>
